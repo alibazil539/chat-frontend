@@ -1,0 +1,36 @@
+body, html, #root {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  font-family: Arial, sans-serif;
+  background: #153242;
+  color: white;
+}
+
+.app-header {
+  padding: 10px;
+  background: #0d1522;
+}
+
+.join-card, .chat-wrapper {
+  padding: 20px;
+}
+
+.messages {
+  height: 300px;
+  overflow-y: auto;
+  border: 1px solid #333;
+  margin: 10px 0;
+  padding: 10px;
+}
+.message.mine {
+  text-align: right;
+}
+.composer {
+  display: flex;
+  gap: 8px;
+}
+.composer input {
+  flex: 1;
+  padding: 8px;
+}
